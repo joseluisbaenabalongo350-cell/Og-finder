@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#111827"><meta name="description" content="Generador de nombres cortos originales de 4 y 5 letras.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png">
+<title>OG Finder</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="logo">OG<span>F</span></div><div><h1>OG Finder</h1><p>Generador de nombres cortos</p></div></header>
+<main>
+<section class="panel">
+<h2>Generar nombres</h2>
+<div class="seg"><button class="selected" data-len="4">4 letras</button><button data-len="5">5 letras</button></div>
+<label>Estilo<select id="style"><option value="pron">Pronunciables</option><option value="random">Aleatorios</option><option value="word">Tipo palabra</option><option value="mixed">Mezcla</option></select></label>
+<label>Cantidad<select id="amount"><option>20</option><option selected>50</option><option>100</option></select></label>
+<button class="primary" id="generate">✦ Generar nombres</button>
+</section>
+<section class="stats"><div><b id="total">0</b><small>Generados</small></div><div><b id="favs">0</b><small>Favoritos</small></div><div><b id="checked">0</b><small>Revisados</small></div></section>
+<nav><button class="selected" data-tab="all">Todos</button><button data-tab="fav">★ Favoritos</button><button data-tab="checked">Revisados</button></nav>
+<div class="listhead"><h2 id="listtitle">Resultados</h2><button id="copyall">Copiar lista</button></div>
+<div id="results" class="results"><p class="empty">Pulsa «Generar nombres» para empezar.</p></div>
+<section class="panel help"><h2>Comprobar disponibilidad</h2><p>Los nombres generados no se comprueban automáticamente. Verifica cada ID directamente en el servicio correspondiente y registra aquí el resultado. «Disponible» solo significa que tú lo has confirmado.</p><a href="https://www.playstation.com/es-es/support/account/change-online-id/" target="_blank" rel="noopener">Ayuda oficial de PlayStation ↗</a></section>
+<section class="bottom"><button id="export">Exportar favoritos</button><button id="clear">Limpiar resultados</button></section>
+<p id="notice" class="notice" role="status">Tus favoritos e historial se guardan en este dispositivo.</p>
+</main><script src="app.js"></script>
+</body></html>
